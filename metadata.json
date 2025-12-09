@@ -1,0 +1,5 @@
+{
+  "name": "R-Grafik Oluşturucu",
+  "description": "CSV verilerinizi yükleyin, bir grafik türü seçin ve R (ggplot2) kodunu anında oluşturun. Ayrıca web üzerinde etkileşimli bir önizleme görün.",
+  "requestFramePermissions": []
+}
